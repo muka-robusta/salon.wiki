@@ -2,7 +2,7 @@
 
 1. User can see main page
 2. User can log in to app
-3. User able to register
+3. User is able to register
 4. User must log in to app to apply for service
 5. User can see list of masters and their rating
 6. User can apply for service option 
